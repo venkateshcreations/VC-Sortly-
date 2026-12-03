@@ -1,0 +1,14 @@
+# Dependencies & Build Outputs
+node_modules/
+vc-sortly-app/node_modules/
+vc-sortly-app/dist/
+vc-sortly-app/dist-ssr/
+
+# Local backend runtime data
+vc-sortly-app/server/data/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+*.local
