@@ -773,6 +773,15 @@ export function App() {
             </span>
             <span aria-hidden="true">·</span>
             <span>100% Free · No Login · Privacy-First</span>
+            <span aria-hidden="true">·</span>
+            <a
+              href="https://github.com/venkateshcreations/VC-Sortly-"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-indigo-600 hover:text-indigo-700 dark:text-indigo-400 dark:hover:text-indigo-300 underline-offset-2 hover:underline"
+            >
+              GitHub Repository
+            </a>
           </div>
 
           <div className="flex flex-wrap items-center justify-center sm:justify-end gap-1.5 text-center sm:text-right">
